@@ -1,0 +1,17 @@
+[ 2026-12-14 00:05:05,259 ] 17 root - INFO - Initiate the data ingestion
+[ 2026-12-14 00:05:10,752 ] 66 root - INFO - Performed train test split on the dataframe
+[ 2026-12-14 00:05:10,752 ] 68 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2026-12-14 00:05:10,752 ] 76 root - INFO - Exporting train and test file path.
+[ 2026-12-14 00:05:10,776 ] 85 root - INFO - Exported train and test file path.
+[ 2026-12-14 00:05:10,776 ] 19 root - INFO - Dat Initiation Completed
+[ 2026-12-14 00:05:10,778 ] 23 root - INFO - Initiate the data validation
+[ 2026-12-14 00:05:10,789 ] 33 root - INFO - Required number of columns:2
+[ 2026-12-14 00:05:10,789 ] 34 root - INFO - Data frame has columns:31
+[ 2026-12-14 00:05:10,789 ] 33 root - INFO - Required number of columns:2
+[ 2026-12-14 00:05:10,789 ] 34 root - INFO - Data frame has columns:31
+[ 2026-12-14 00:05:10,850 ] 25 root - INFO - Data Validation Completed
+[ 2026-12-14 00:05:10,850 ] 27 root - INFO - data transformation started
+[ 2026-12-14 00:05:10,850 ] 62 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[ 2026-12-14 00:05:10,850 ] 64 root - INFO - Starting data transformation
+[ 2026-12-14 00:05:10,861 ] 47 root - INFO - Entered get_data_transformer_object method of Transformation class
+[ 2026-12-14 00:05:10,861 ] 53 root - INFO - Initialise KNNImputer with {'missing_values': nan, 'n_neighbors': 3, 'weights': 'uniform'}

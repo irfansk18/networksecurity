@@ -1,0 +1,15 @@
+[ 2026-12-13 23:55:40,593 ] 17 root - INFO - Initiate the data ingestion
+[ 2026-12-13 23:55:44,999 ] 66 root - INFO - Performed train test split on the dataframe
+[ 2026-12-13 23:55:44,999 ] 68 root - INFO - Exited split_data_as_train_test method of Data_Ingestion class
+[ 2026-12-13 23:55:44,999 ] 76 root - INFO - Exporting train and test file path.
+[ 2026-12-13 23:55:45,024 ] 85 root - INFO - Exported train and test file path.
+[ 2026-12-13 23:55:45,024 ] 19 root - INFO - Dat Initiation Completed
+[ 2026-12-13 23:55:45,025 ] 23 root - INFO - Initiate the data validation
+[ 2026-12-13 23:55:45,038 ] 33 root - INFO - Required number of columns:2
+[ 2026-12-13 23:55:45,038 ] 34 root - INFO - Data frame has columns:31
+[ 2026-12-13 23:55:45,038 ] 33 root - INFO - Required number of columns:2
+[ 2026-12-13 23:55:45,038 ] 34 root - INFO - Data frame has columns:31
+[ 2026-12-13 23:55:45,099 ] 25 root - INFO - Data Validation Completed
+[ 2026-12-13 23:55:45,099 ] 27 root - INFO - data transformation started
+[ 2026-12-13 23:55:45,100 ] 62 root - INFO - Entered initiate_data_transformation method of DataTransformation class
+[ 2026-12-13 23:55:45,100 ] 64 root - INFO - Starting data transformation
