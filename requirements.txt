@@ -3,9 +3,13 @@ pandas
 numpy
 pymongo
 certifi
-scikit-learn
+scikit-learn==1.7.2
 dill
 mlflow
 pyaml
+dagshub
+fastapi
+uvicorn
+
 
 ## -e .
